@@ -53,8 +53,6 @@ faq:
     a: "用同一个账号、同一个模型、同一个任务，分别在原生 CLI 和第三方工作台里执行，对比额度消耗；同时留意空闲时有没有额外的模型调用、异常时 Agent 会不会反复重试，以及哪些模块会读取你的登录凭证和 API Key。"
 ---
 
-> ▶ **视频版已在 YouTube 发布：[“窃取”你的数据和密钥？偷跑额度？触发 Claude Code、Codex 封号？| T3 Code](https://youtu.be/RSDtxwwgRhM)**
-
 {{< youtube RSDtxwwgRhM >}}
 
 最近，海外热门的开源 AI 编程工具 T3 Code，被爆出在后台读取用户的 Claude Code 和 Codex 登录认证文件。而随着我们进一步调查，发现这件事还不只是遥测数据这么简单。

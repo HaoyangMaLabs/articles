@@ -49,8 +49,6 @@ faq:
     a: "不是。它们也可以安装到 Claude Code、Codex 等支持 Skills 的 AI 编程工具中，也可以只单独使用其中一个。"
 ---
 
-> ▶ **视频版已在 YouTube 发布：[不到 10 块钱做出高级质感网页，只需用 DeepSeek | 去除网页 AI 味](https://youtu.be/7y65epAhF5I)**
-
 {{< youtube 7y65epAhF5I >}}
 
 高级的字体排版，精致的产品演示动画，自然流畅的交互动效——如果我告诉你，这些效果可以用 DeepSeek 来实现，而且制作一个完整产品官网的 API 成本甚至不到 10 块钱，你敢相信吗？
