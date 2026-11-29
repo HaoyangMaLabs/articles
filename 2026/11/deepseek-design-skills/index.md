@@ -13,6 +13,28 @@ about: ["AI 网页设计", "DeepSeek", "Agent Skills"]
 categories: ["Notes"]
 youtube: "7y65epAhF5I"
 videoTitle: "不到 10 块钱做出高级质感网页，只需用 DeepSeek | 去除网页 AI 味 | 为什么你用 AI 做的网页总是很丑？"
+videoDuration: 745
+chapters:
+  - t: "00:00"
+    title: "效果演示"
+  - t: "01:01"
+    title: "AI 做的网页为什么总有“AI 味”"
+  - t: "01:50"
+    title: "什么是 Design Skills"
+  - t: "02:12"
+    title: "Hallmark：50 种设计主题，解决视觉审美"
+  - t: "03:27"
+    title: "Stage a Show：像导演一样做产品演示动画"
+  - t: "06:08"
+    title: "Emil Kowalski：让交互动效更自然"
+  - t: "07:32"
+    title: "3 个 Skills 怎么组合使用"
+  - t: "08:05"
+    title: "实操：Panda Code + DeepSeek V4.1 Flash"
+  - t: "09:36"
+    title: "成本拆解：为什么不到 10 块钱"
+  - t: "11:03"
+    title: "总结"
 faqTitle: "常见问题"
 faq:
   - q: "为什么 AI 做的网页总有“AI 味”？"
