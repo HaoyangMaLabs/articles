@@ -11,6 +11,52 @@ tags: ["AI", "密码学", "Claude", "Anthropic", "后量子密码", "AI安全"]
 keywords: ["Anthropic 格密码学", "ML-KEM", "ML-DSA", "星系级算法", "Galactic Algorithm", "CIRG 初步评估", "Cloudflare 后量子", "结构化格", "Lean 4 形式化证明", "后量子密码安全吗", "Claude 数学研究", "混合加密"]
 about: ["格密码学", "后量子密码", "AI 数学研究"]
 categories: ["Notes"]
+youtube: "4AlL0KvxzbI"
+videoTitle: "你的密码还安全吗？Anthropic 公布 4 篇格密码学论文，密码学暂时安全，但动摇了\"结构化格\"的长期信心 | 后量子密码 | RSA加密"
+videoDuration: 491
+chapters:
+  - t: "00:00"
+    title: "谜底揭开：4 篇格密码学论文"
+  - t: "00:14"
+    title: "来自未公开的内部 Claude 模型"
+  - t: "00:23"
+    title: "新量子算法打到了谁"
+  - t: "00:33"
+    title: "ML-KEM 与 ML-DSA"
+  - t: "00:56"
+    title: "为什么暂时没有实际影响"
+  - t: "01:09"
+    title: "复杂度更低，为什么反而没威胁"
+  - t: "01:56"
+    title: "星系级算法"
+  - t: "02:05"
+    title: "远超 2 的 1000 次方"
+  - t: "02:28"
+    title: "数十亿个逻辑量子比特"
+  - t: "02:49"
+    title: "优化没有成功"
+  - t: "03:08"
+    title: "结构化格 vs 非结构化格"
+  - t: "03:35"
+    title: "另外三篇论文"
+  - t: "04:06"
+    title: "541 页与 Lean 4 形式化证明"
+  - t: "04:22"
+    title: "什么是形式化证明"
+  - t: "05:10"
+    title: "CIRG：提前披露与评估结论"
+  - t: "05:38"
+    title: "建议：继续迁移、混合加密"
+  - t: "05:55"
+    title: "算法切换能力"
+  - t: "06:10"
+    title: "Cloudflare：73% 已后量子加密"
+  - t: "06:34"
+    title: "我们的看法"
+  - t: "07:26"
+    title: "没公布的信息"
+  - t: "07:49"
+    title: "现有密码仍然安全，保持关注"
 faqTitle: "常见问题"
 faq:
   - q: "Anthropic 这次到底公布了什么？"
@@ -26,6 +72,8 @@ faq:
   - q: "后量子密码迁移还要继续吗？"
     a: "要。CIRG 建议继续迁移，使用各应用能支持的最高安全等级，采用混合方案，并把系统设计成可以快速替换单个算法。Cloudflare 表示不会因此停止部署后量子加密。"
 ---
+
+{{< youtube 4AlL0KvxzbI >}}
 
 上一期讲到，21 位密码学家成立了“密码学事件审查小组”（CIRG），传闻有人握有密码分析方面的重要成果。[那一期]({{< ref "../../11/ai-cryptography-cirg/index.md" >}})的结尾留了个悬念：到底是什么成果？
 
