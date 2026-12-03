@@ -12,7 +12,7 @@ keywords: ["Codex 教程", "OpenAI Codex 安装", "Codex 新手", "Codex 登录"
 about: ["OpenAI Codex", "AI 编程智能体", "提示词"]
 categories: ["Notes"]
 youtube: "HjKHHuV_8G0"
-videoTitle: "4 分钟学会 Codex：不懂代码也能用"
+videoTitle: "4 分钟学会 Codex ：0基础新手教程 | 一句话让 AI 帮你提升工作效率 | 安装配置使用【老马10分钟教程】| 2026 ChatGPT教程 | 2027 最新GPT教程"
 videoDuration: 259
 chapters:
   - t: "00:00"

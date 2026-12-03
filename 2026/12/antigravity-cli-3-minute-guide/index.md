@@ -11,6 +11,32 @@ tags: ["AI", "Google", "Gemini", "Antigravity", "教程", "效率工具"]
 keywords: ["Antigravity 教程", "Antigravity CLI", "agy 命令", "谷歌 AI 编程", "Gemini 4 Neon", "Gemini 4 Carbon", "Gemini 4 Hydrogen", "Antigravity 安装", "Antigravity 登录", "agy -c", "AI 整理表格", "零基础 AI 编程"]
 about: ["Antigravity CLI", "Gemini", "AI 编程智能体", "提示词"]
 categories: ["Notes"]
+youtube: "66VTErlfxW4"
+videoTitle: "3分钟学会Antigravity CLI ：0基础新手教程 | 一句话让 AI 帮你做Excel表格 | 安装配置使用【老马10分钟教程】| 2027 最新Gemini Neon使用教程 谷歌双子座"
+videoDuration: 235
+chapters:
+  - t: "00:00"
+    title: "开场：前两期讲了 Claude Code 和 Codex"
+  - t: "00:05"
+    title: "谷歌的 Antigravity"
+  - t: "00:18"
+    title: "安装"
+  - t: "00:36"
+    title: "登录谷歌账号"
+  - t: "00:45"
+    title: "实战：记账表格合并出图"
+  - t: "01:26"
+    title: "/diff 与 Esc 回退"
+  - t: "01:39"
+    title: "计划模式"
+  - t: "01:51"
+    title: "/model：Gemini 4 系列"
+  - t: "02:36"
+    title: "编排模式与思考档位"
+  - t: "02:57"
+    title: "常用命令"
+  - t: "03:29"
+    title: "总结：换着用更好"
 faqTitle: "常见问题"
 faq:
   - q: "Antigravity 是什么？和 Claude Code、Codex 有什么不同？"
@@ -26,6 +52,8 @@ faq:
   - q: "今天没做完，明天怎么接着做？"
     a: "关掉终端后，第二天在同一个文件夹输入 agy -c，就能接着上次的对话继续。"
 ---
+
+{{< youtube 66VTErlfxW4 >}}
 
 前两期讲了 [Claude Code]({{< ref "../claude-code-5-minute-guide/index.md" >}}) 和 [Codex]({{< ref "../codex-4-minute-guide/index.md" >}})，这期是谷歌的 Antigravity。它有个挺有意思的地方：除了谷歌自家的 Gemini，你还可以在里面**直接用 Claude**。同样不需要懂编程，用中文说需求就行。
 
