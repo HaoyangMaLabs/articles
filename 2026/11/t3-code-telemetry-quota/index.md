@@ -10,7 +10,7 @@ description: "T3 Code 被曝读取 Claude Code 和 Codex 的登录认证文件�
 tags: ["AI", "AI编程", "T3 Code", "Claude Code", "Codex", "隐私", "遥测"]
 keywords: ["T3 Code", "T3 Code 遥测", "T3 Code 盗号", "T3 Code 额度消耗", "Claude Code 额度", "Claude Max 5小时额度", "Codex 上下文压缩", "Claude Agent SDK", "Codex App Server", "第三方 AI 编程工具 封号", "多 Agent 编程工作台", "Panda Code", "DO_NOT_TRACK"]
 about: ["T3 Code", "AI 编程工具", "软件遥测与隐私"]
-categories: ["Notes"]
+categories: ["News"]
 youtube: "RSDtxwwgRhM"
 videoTitle: "“窃取”你的数据和密钥？偷跑额度？触发 Claude Code、Codex 封号？| T3 Code"
 videoDuration: 1119

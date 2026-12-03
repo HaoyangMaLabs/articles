@@ -10,7 +10,7 @@ description: "有开发者发现 Claude 写的训练程序跑 24000 步不如 Ge
 tags: ["AI", "AI编程", "Claude Code", "Anthropic", "模型训练", "Coding Agent"]
 keywords: ["Claude 投毒", "Claude 降智", "Claude Code 模型研发", "DoNotSabotage", "Astropulse", "KernelBench", "GPU 算子优化", "nanoGPT", "Claude Fable 5.2", "Claude Mythos 5.2", "AI 研发能力限制", "反蒸馏", "Coding Agent", "模型训练代码检查"]
 about: ["Claude Code", "AI 研发能力限制", "Coding Agent 可靠性"]
-categories: ["Notes"]
+categories: ["News"]
 youtube: "3FDmzyAgNgU"
 videoTitle: "Claude 代码投毒？降智？模型研发争议全解析"
 videoDuration: 923

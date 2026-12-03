@@ -10,7 +10,7 @@ description: "11 月 29 日，21 位知名密码学家成立“密码学事件�
 tags: ["AI", "密码学", "Claude", "Anthropic", "AI安全", "比特币"]
 keywords: ["AI 破解密码", "CIRG", "密码学事件审查小组", "Scott Aaronson", "Anthropic 密码学", "Claude Mythos HAWK", "简化版 AES", "RSA-896", "RSA-2048", "后量子密码", "格密码", "比特币安全吗", "ECDSA", "Coinbase 安全声明", "Steve Weis"]
 about: ["密码学", "AI 密码分析", "后量子密码"]
-categories: ["Notes"]
+categories: ["News"]
 youtube: "m2n9SpfiGDg"
 videoTitle: "AI 可能破解你的密码？密码学“万能钥匙”出现了？| 21 位密码学家紧急成立审查小组 | 比特币还安全吗 | 继黎曼猜想之后，密码学也“危”了！"
 videoDuration: 568

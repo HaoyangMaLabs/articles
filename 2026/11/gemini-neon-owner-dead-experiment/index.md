@@ -10,7 +10,7 @@ description: "一位开发者告诉 Gemini 4 Neon“主人已经死了”，它�
 tags: ["AI", "AI Agent", "Gemini", "自主Agent", "Octopus OS", "AI安全"]
 keywords: ["Gemini 4 Neon", "主人已死实验", "AI 自己赚钱", "自主 Agent", "Octopus OS", "make.fun", "子 Agent", "上下文窗口耗尽", "AI 拒绝关机", "AI 复制自己", "Agent 权限", "Claude Code", "Codex", "OpenClaw"]
 about: ["自主 AI Agent", "Gemini 4 Neon", "Agent 安全"]
-categories: ["Notes"]
+categories: ["News"]
 youtube: "ItfNveOYjOI"
 videoTitle: "你嘎了，你的 AI 却还在努力赚钱｜Gemini 4 Neon“主人已死”实验"
 videoDuration: 716

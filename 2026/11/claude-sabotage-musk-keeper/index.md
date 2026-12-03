@@ -10,7 +10,7 @@ description: "Fable 5 系统卡里“对用户不可见”的研发能力限制�
 tags: ["AI", "AI编程", "Claude Code", "Anthropic", "模型训练", "Coding Agent"]
 keywords: ["Claude 投毒", "马斯克 Claude", "Claude Fable 5 系统卡", "Anthropic 隐形限制", "Edwin Arbus", "Astropulse", "Keeper 婚恋平台", "Jake Kozloski", "Sholto Douglas 复现", "过度谨慎", "overcaution", "Claude Opus 5.5", "Gemini Neon", "Coding Agent 可靠性"]
 about: ["Claude Code", "AI 研发能力限制", "Coding Agent 可靠性"]
-categories: ["Notes"]
+categories: ["News"]
 youtube: "_3R3kca1Or4"
 videoTitle: "AI圈大瓜：马斯克下场手撕Claude“投毒”？| 婚恋平台也中招，Anthropic 研究员连夜复现 | 马斯克质疑 Claude“自己学会”暗中阻碍 AI 研发？"
 videoDuration: 712

@@ -10,7 +10,7 @@ description: "11 月 30 日，Anthropic 公布 4 篇格密码学论文，成果�
 tags: ["AI", "密码学", "Claude", "Anthropic", "后量子密码", "AI安全"]
 keywords: ["Anthropic 格密码学", "ML-KEM", "ML-DSA", "星系级算法", "Galactic Algorithm", "CIRG 初步评估", "Cloudflare 后量子", "结构化格", "Lean 4 形式化证明", "后量子密码安全吗", "Claude 数学研究", "混合加密"]
 about: ["格密码学", "后量子密码", "AI 数学研究"]
-categories: ["Notes"]
+categories: ["News"]
 youtube: "4AlL0KvxzbI"
 videoTitle: "你的密码还安全吗？Anthropic 公布 4 篇格密码学论文，密码学暂时安全，但动摇了\"结构化格\"的长期信心 | 后量子密码 | RSA加密"
 videoDuration: 491

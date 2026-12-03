@@ -10,7 +10,7 @@ description: "12 月 2 日，Cloudflare CEO 说收到了重大情况通报，NSA
 tags: ["AI", "密码学", "后量子密码", "NSA", "网络安全", "比特币"]
 keywords: ["NSA 后量子密码", "立即迁移后量子", "后 AI 密码学", "Post-AI cryptography", "Matthew Prince 警告", "P-256 Curve25519 不安全", "Filippo Valsorda", "先存后解 Harvest Now Decrypt Later", "ML-DSA 签名大小", "CNSA 2.0", "比特币 secp256k1 后量子", "密码敏捷性 Crypto Agility", "X25519MLKEM768"]
 about: ["后量子密码", "NSA", "AI 密码分析"]
-categories: ["Notes"]
+categories: ["News"]
 youtube: "jQfFSYir4f0"
 videoTitle: "密码学警报拉响，AI进展或藏重磅消息。NSA紧急发公告，近日密码相关市场巨震。后AI密码时代，你可能需要天天更新密钥了，一次加密永久保密的时代可能正在远去"
 videoDuration: 878
