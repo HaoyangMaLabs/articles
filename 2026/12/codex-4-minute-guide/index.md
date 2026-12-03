@@ -37,7 +37,7 @@ Codex 是 OpenAI 推出的 AI 编程智能体。和 ChatGPT 这样的网页聊�
 
 ## 第一步：安装
 
-打开终端，复制命令，粘贴，回车。
+打开终端（macOS）或 PowerShell（Windows），复制命令，粘贴，回车。（不知道怎么打开终端，看下一步的第 1 点。）
 
 macOS / Linux：
 
@@ -59,11 +59,55 @@ codex --version
 
 ## 第二步：建一个工作文件夹，启动
 
-Codex 以“当前所在的文件夹”为工作空间。先新建一个专用文件夹，比如在桌面建 `my-workspace`，进入后输入：
+Codex 以“当前所在的文件夹”为工作范围，所以先给它一个专用的空间。如果你从没在终端里切换过目录，照下面一步步做就行。
+
+**1. 打开终端。** macOS：按 `Command + 空格`，输入“终端”回车。Windows：按 `Win` 键，输入 `PowerShell` 回车。刚打开时，你所在的位置是自己的用户目录（主目录）。
+
+**2. 新建文件夹**，名字用英文，比如 `my-workspace`（macOS 和 Windows 通用）：
+
+```bash
+mkdir my-workspace
+```
+
+**3. 进入这个文件夹**（`cd` 就是“进入某个文件夹”）：
+
+```bash
+cd my-workspace
+```
+
+**4. 确认你在哪里**，用来看当前路径和文件夹里有什么：
+
+```bash
+# macOS / Linux：显示当前路径；列出文件
+pwd
+ls
+```
+
+```powershell
+# Windows PowerShell：显示当前路径；列出文件
+pwd
+dir
+```
+
+**5. 把要处理的文件放进这个文件夹。** 下面这条会用系统的文件管理器打开当前文件夹，直接把文件拖进去就行：
+
+```bash
+# macOS
+open .
+```
+
+```powershell
+# Windows PowerShell
+explorer .
+```
+
+**6. 启动：**
 
 ```bash
 codex
 ```
+
+想退出，连按两次 `Ctrl + C`。想回到上一级文件夹，输入 `cd ..`。下次要继续用，重新打开终端，先输入 `cd my-workspace` 进去再启动。（每次打开终端都是回到主目录，所以要先 `cd`。）
 
 ## 第三步：登录
 
