@@ -11,6 +11,26 @@ tags: ["AI", "Claude", "Claude Code", "教程", "效率工具"]
 keywords: ["Claude Code 教程", "Claude Code 安装", "Claude Code 新手", "Claude Code 登录", "Claude Code 提示词", "Plan Mode", "CLAUDE.md", "Claude Code 常用命令", "AI 编程智能体", "零基础 AI 编程"]
 about: ["Claude Code", "AI 编程智能体", "提示词"]
 categories: ["Notes"]
+youtube: "qXEDagjrqrw"
+videoTitle: "5 分钟学会 Claude Code ：0基础新手教程 | 一句话让 AI 帮你做视频 | 安装配置使用【老马10分钟教程】| 2026 claude教程 | 2027 最新claude教程"
+videoDuration: 333
+chapters:
+  - t: "00:00"
+    title: "编程是 AI 时代的入场券"
+  - t: "00:30"
+    title: "什么是 Claude Code"
+  - t: "00:57"
+    title: "安装与启动"
+  - t: "01:31"
+    title: "实战：让 Claude Code 做视频"
+  - t: "02:50"
+    title: "工作模式与 Plan Mode"
+  - t: "03:18"
+    title: "常用命令"
+  - t: "04:47"
+    title: "CLAUDE.md"
+  - t: "05:18"
+    title: "总结"
 faqTitle: "常见问题"
 faq:
   - q: "完全不懂代码，能用 Claude Code 吗？"
@@ -26,6 +46,8 @@ faq:
   - q: "CLAUDE.md 是什么，要怎么写？"
     a: "CLAUDE.md 是放在工作文件夹里的“AI 工作说明书”，写上长期要遵守的规则，比如始终用中文回复、不要删除原始素材、视频统一 16:9。每次在这个文件夹开新会话，Claude Code 都会先读它。可以直接让 Claude Code 帮你创建。"
 ---
+
+{{< youtube qXEDagjrqrw >}}
 
 编程是普通人进入 AI 时代的一张入场券：很多要花几个小时的工作，靠程序可能几分钟，甚至几秒钟就能完成。过去的门槛是学习成本，现在你只要学会 Claude Code，哪怕完全不懂代码，也能享受到这种效率。
 

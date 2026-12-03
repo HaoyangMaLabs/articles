@@ -11,6 +11,30 @@ tags: ["AI", "OpenAI", "Codex", "教程", "效率工具"]
 keywords: ["Codex 教程", "OpenAI Codex 安装", "Codex 新手", "Codex 登录", "Codex 提示词", "Codex 权限", "Plan Mode", "AGENTS.md", "Codex 常用命令", "AI 编程智能体", "零基础 AI 编程"]
 about: ["OpenAI Codex", "AI 编程智能体", "提示词"]
 categories: ["Notes"]
+youtube: "HjKHHuV_8G0"
+videoTitle: "4 分钟学会 Codex：不懂代码也能用"
+videoDuration: 259
+chapters:
+  - t: "00:00"
+    title: "开场：Claude Code 的老对手"
+  - t: "00:17"
+    title: "什么是 Codex"
+  - t: "00:37"
+    title: "安装与启动"
+  - t: "00:58"
+    title: "登录方式"
+  - t: "01:08"
+    title: "实战：一句话整理几百张照片"
+  - t: "02:00"
+    title: "权限设置"
+  - t: "02:23"
+    title: "Plan Mode"
+  - t: "02:39"
+    title: "常用命令"
+  - t: "03:37"
+    title: "AGENTS.md"
+  - t: "04:06"
+    title: "总结"
 faqTitle: "常见问题"
 faq:
   - q: "Codex 是什么？和 ChatGPT 网页版有什么区别？"
@@ -26,6 +50,8 @@ faq:
   - q: "AGENTS.md 是什么？"
     a: "AGENTS.md 是放在工作空间里的“AI 工作说明书”，记录你的工作内容、操作习惯和需要 AI 长期遵守的规则，比如始终使用中文回复、不要删除原始文件、图片统一导出为 JPG。输入 /init，Codex 会帮你生成。之后每次在这个工作空间开新对话，它都会先读这份文件。"
 ---
+
+{{< youtube HjKHHuV_8G0 >}}
 
 上一期讲了 [Claude Code]({{< ref "../claude-code-5-minute-guide/index.md" >}})，这期讲它的老对手：OpenAI 的 Codex。同样，就算完全不懂代码，也能用它把想法变成能运行的工具。
 
