@@ -11,7 +11,7 @@ tags: ["AI", "Google", "Gemini", "Nano Banana", "教程", "AI 绘画"]
 keywords: ["Nano Banana 3 教程", "Nano Banana 3", "Gemini 修图", "AI 改图", "AI 局部修改", "透明背景 PNG", "Gemini 自定义风格", "Hex 色值", "AI 生图", "AI 提取素材"]
 about: ["Nano Banana 3", "Gemini", "AI 图像编辑", "透明背景"]
 categories: ["Notes"]
-youtube: "vew0FqSdx8w"
+youtube: "n7KrmMpkvBI"
 videoTitle: "5 分钟学会Nano Banana 3：Gemini AI 修图全流程、新功能教程"
 videoDuration: 306
 chapters:
@@ -57,7 +57,7 @@ faq:
     a: "它把品牌的配色、字体和设计风格保存下来，以后每次生成图片不用重新描述一遍。打开 Gemini 的样式创建页面，起名字、添加参考图片、logo、产品照片，还可以添加调色板和字体，并在“准则”里用自然语言写设计要求，系统会自动保存。使用时在对话框输入对应的引用名，选中后输入框上方会出现样式卡片，再输入想要生成的内容。"
 ---
 
-{{< youtube vew0FqSdx8w >}}
+{{< youtube n7KrmMpkvBI >}}
 
 你是否有过这样的经历：好不容易用 AI 生成了一张满意的图片，只有几个细节需要修改，结果该改的地方没改对，不该改的地方也被改了；或者想把图片里的某个元素单独提取出来，结果元素的光影、细节、大小、形状全都变了。
 
