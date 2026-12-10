@@ -11,8 +11,8 @@ tags: ["AI", "密码学", "Claude", "Anthropic", "AI安全", "比特币"]
 keywords: ["AI 破解密码", "CIRG", "密码学事件审查小组", "Scott Aaronson", "Anthropic 密码学", "Claude Mythos HAWK", "简化版 AES", "RSA-896", "RSA-2048", "后量子密码", "格密码", "比特币安全吗", "ECDSA", "Coinbase 安全声明", "Steve Weis"]
 about: ["密码学", "AI 密码分析", "后量子密码"]
 categories: ["News"]
-youtube: "m2n9SpfiGDg"
-videoTitle: "AI 可能破解你的密码？密码学“万能钥匙”出现了？| 21 位密码学家紧急成立审查小组 | 比特币还安全吗 | 继黎曼猜想之后，密码学也“危”了！"
+youtube: "SXeU3acIvAw"
+videoTitle: "你的密码，正在被 AI 破解？21 位密码学家紧急成立审查小组 | 密码学\"万能钥匙\"传闻 | Claude 60 小时攻破两年审查的后量子算法 | RSA | 继黎曼猜想后，密码学也“危”了"
 videoDuration: 568
 chapters:
   - t: "00:00"
@@ -67,7 +67,7 @@ faq:
     a: "比特币用的是 secp256k1 椭圆曲线上的 ECDSA 和 Schnorr 签名，不是 RSA，RSA 被突破不会直接影响比特币私钥。只有椭圆曲线离散对数问题被突破，才会直接影响比特币、以太坊、部分 SSH 和密钥交换。目前没有这方面的公开证据，不必因为传闻急着转移资产，更要警惕借机骗取助记词和私钥的诈骗。"
 ---
 
-{{< youtube m2n9SpfiGDg >}}
+{{< youtube SXeU3acIvAw >}}
 
 我们的银行卡、手机支付、聊天记录、比特币钱包，都靠现代密码学保护。
 
