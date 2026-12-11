@@ -11,6 +11,7 @@ tags: ["AI", "Anthropic", "Claude", "数学", "泛函分析", "希尔伯特空�
 keywords: ["不变子空间", "不变子空间问题", "不变子空间猜想", "Claude 证伪不变子空间猜想", "希尔伯特空间", "有界线性算子", "Lean 形式化证明", "Anthropic", "潮汐调和分析"]
 about: ["不变子空间问题", "希尔伯特空间", "Claude", "Lean 形式化证明"]
 categories: ["News"]
+youtube: "gsd5zF2rhRg"
 videoTitle: "Claude 证伪不变子空间猜想？AI 推翻希尔伯特空间数十年难题 | Lean 形式化证明 | Anthropic"
 videoDuration: 853
 chapters:
@@ -41,6 +42,8 @@ faq:
   - q: "反例是怎么构造的？"
     a: "按视频的概述，Claude 通过不断复制有限维模块，并在模块之间加入可控的微扰，构造出一个无限维算子。从任意一个非零向量出发，把反复作用产生的向量做线性组合，就可以任意逼近整个空间中的任何向量，所以任何包含非零向量的闭不变子空间都必须是整个空间。具体细节请以原论文为准。"
 ---
+
+{{< youtube gsd5zF2rhRg >}}
 
 2026 年 12 月 2 日，Anthropic 在 GitHub 的形式化数学仓库里公开了一篇只有五页的论文。
 
