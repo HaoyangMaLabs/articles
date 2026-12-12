@@ -11,6 +11,9 @@ tags: ["AI", "OpenAI", "GPT-6.3 Astra", "大模型", "评测"]
 keywords: ["GPT-6.3 Astra", "GPT-6.3 Astra 评测", "GPT-6.3", "OpenAI 新模型", "持久模式", "Persistent mode", "音视频理解", "Terminal-Bench 4.1", "GPT-6.3 Astra 价格"]
 about: ["GPT-6.3 Astra", "OpenAI", "持久模式", "原生音视频理解"]
 categories: ["News"]
+youtube: "iuBy2QnqWUo"
+videoTitle: "GPT-6.3 Astra 评测：24小时持续模式、音视频理解、价格一次讲清 | OpenAI"
+videoDuration: 584
 chapters:
   - t: "00:00"
     title: "开场：一条“全是 Astra 做的”发布片"
@@ -45,6 +48,8 @@ faq:
 ---
 
 2026 年 12 月 11 日，OpenAI 发布了新模型 GPT-6.3 Astra。本文是视频的图文版，按“能做什么、测得怎么样、花多少钱”梳理这次发布。文中的评测数据来自 OpenAI 发布材料和 The Decoder、VentureBeat、Kingy.ai 等媒体报道，属于厂商或第三方首批公布的结果。
+
+{{< youtube iuBy2QnqWUo >}}
 
 ## 一条“全是 Astra 做的”发布片
 
