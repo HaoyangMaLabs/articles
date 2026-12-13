@@ -11,6 +11,9 @@ tags: ["AI", "OpenAI", "数学", "超越数", "沙努埃尔猜想", "Lean", "数
 keywords: ["沙努埃尔猜想", "Schanuel 猜想", "OpenAI 数学论文", "π 和 e 代数独立", "超越数论", "单值群", "周期", "Lean 形式化证明", "Macintyre Wilkie"]
 about: ["沙努埃尔猜想", "超越数论", "OpenAI", "Lean 形式化证明"]
 categories: ["News"]
+youtube: "ZR4vZSY4xYU"
+videoTitle: "OpenAI 沙努埃尔猜想论文解读：π 和 e 代数独立？| 超越数论 | 单值群与周期 | Lean 形式化验证"
+videoDuration: 486
 chapters:
   - t: "00:00"
     title: "开场：OpenAI 公开 12 篇数学论文"
@@ -41,6 +44,8 @@ faq:
   - q: "这项研究验证到什么程度了？"
     a: "OpenAI 同时公开了 Lean 形式化证明和挑战文件。MIT 数学系网站上的外部验证报告涉及 5993 个 Lean 模块、超过 141 万行代码（不含 Mathlib），九组挑战均通过检查；14 条定理的公理依赖只用到 Lean 中常见的三个基础公理。但检查针对的是挑战文件中的形式化命题，与纸面论文的对应关系需要单独核查；受内存限制，逐模块重放尚未全部完成。"
 ---
+
+{{< youtube ZR4vZSY4xYU >}}
 
 2026 年 12 月 12 日，OpenAI 在自己的数学研究仓库里，一口气公开了 12 篇数学论文。
 
