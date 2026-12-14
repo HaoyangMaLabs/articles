@@ -11,6 +11,9 @@ tags: ["GitHub", "开源项目", "x86Sim", "iOS", "Magnitude", "本地大模型"
 keywords: ["GitHub 每日推荐", "Linux iOS 模拟器", "不用 Mac 跑 iOS", "x86Sim", "Magnitude 推理引擎", "硬盘跑大模型", "低显存跑大模型", "MoE 本地推理", "Claude Code 本地模型", "WebGL 2 体积云", "Cloud Lab"]
 about: ["x86Sim", "Magnitude", "Cloud Lab", "GitHub 开源项目"]
 categories: ["Notes"]
+youtube: "ai5QRaLEtPs"
+videoTitle: "「GitHub每日推荐 01」不用Mac在Linux跑iOS模拟器 x86Sim、低显存硬盘跑本地大模型 Magnitude、WebGL2体积云 Cloud Lab"
+videoDuration: 184
 chapters:
   - t: "00:00"
     title: "开场：本期 3 个 GitHub 开源项目"
@@ -35,6 +38,8 @@ faq:
 ---
 
 本文是《GitHub 每日推荐》第 1 期的图文版，介绍三个方向互补的开源项目：一个解决跨平台开发痛点，一个解决本地大模型显存瓶颈，还有一个是可直接上手把玩的浏览器实时图形实验。
+
+{{< youtube ai5QRaLEtPs >}}
 
 文中信息核对截至 **2026 年 12 月 14 日**，事实依据各仓库的公开 README、Release 记录与官方文档。
 
