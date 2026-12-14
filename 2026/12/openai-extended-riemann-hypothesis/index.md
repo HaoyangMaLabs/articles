@@ -11,6 +11,7 @@ tags: ["AI", "OpenAI", "数学", "黎曼猜想", "扩展黎曼猜想", "数论",
 keywords: ["黎曼猜想", "扩展黎曼猜想", "OpenAI 黎曼猜想", "戴德金 ζ 函数", "千禧年难题", "Lean 形式化证明", "Stepanov 方法", "临界线", "OpenAI 数学论文"]
 about: ["黎曼猜想", "扩展黎曼猜想", "OpenAI", "Lean 形式化证明"]
 categories: ["News"]
+youtube: "lPL-hx2CKUg"
 videoTitle: "OpenAI 证明黎曼猜想了吗？扩展黎曼猜想论文解读 | 戴德金 ζ 函数 | 千禧年难题 | Lean 形式化验证"
 videoDuration: 810
 chapters:
@@ -49,6 +50,8 @@ faq:
   - q: "OpenAI 能拿到克雷研究所的 100 万美元奖金吗？"
     a: "目前没有找到克雷数学研究所认定此次证明或授予奖金的公告。按照千禧年难题的评奖规则，相关研究需要在符合规定的出版物上发表，自发表之日起经过至少两年，并获得数学界的普遍认可。"
 ---
+
+{{< youtube lPL-hx2CKUg >}}
 
 OpenAI 公开了一篇长达 145 页的数学论文，标题是《The extended Riemann hypothesis for Dedekind zeta functions》，即戴德金 ζ 函数的扩展黎曼猜想。
 
