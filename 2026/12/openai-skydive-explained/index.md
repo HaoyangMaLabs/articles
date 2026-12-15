@@ -11,6 +11,9 @@ tags: ["AI", "OpenAI", "ChatGPT", "Skydive", "AI快报", "电脑操作"]
 keywords: ["OpenAI Skydive", "Skydive 是什么", "ChatGPT 语音操作电脑", "ChatGPT Mac", "AI 操作电脑", "Computer Use", "OSWorld 2.1", "Skydive 隐私", "Skydive Windows", "Skydive 额度"]
 about: ["OpenAI Skydive", "ChatGPT 桌面端", "AI 电脑操作"]
 categories: ["Notes"]
+youtube: "tXz_bNP7Bdk"
+videoTitle: "OpenAI Skydive 发布：快 17 倍？仅限 Mac，Windows 何时来 【老马AI快报】"
+videoDuration: 219
 chapters:
   - t: "00:00"
     title: "开场：边说边做，AI 直接操作电脑"
@@ -49,6 +52,8 @@ faq:
 ---
 
 OpenAI 在 2026 年 12 月 14 日发布了 ChatGPT 桌面端的新功能 **Skydive**：说一句话，或者打一行字，AI 就能看着你的屏幕，自己点击、输入、切换应用，甚至你的话还没说完，它已经开始做第一步。本文是视频的图文版，把它是什么、为什么快、怎么控制、隐私怎么处理、谁能用、额度怎么算，按顺序讲清楚。
+
+{{< youtube tXz_bNP7Bdk >}}
 
 文中信息整理自 OpenAI 官方发布页（[openai.com/index/meet-skydive](https://openai.com/index/meet-skydive)）和公开报道，核对截至 **2026 年 12 月 15 日**。文中所有速度数据都是 OpenAI 自己公布的测试结果，我们没有做独立评测。
 
