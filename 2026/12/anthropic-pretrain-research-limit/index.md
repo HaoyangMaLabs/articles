@@ -11,6 +11,9 @@ tags: ["AI", "Anthropic", "Claude", "马斯克", "AI 安全", "预训练"]
 keywords: ["Anthropic 限制预训练研究", "Claude 护栏", "马斯克 批评 Anthropic", "下一代 Opus", "Claude Fable 5.2", "算力乘数", "递归自我改进", "Tim Sweeney Claude 封号", "模型蒸馏检测", "Sam McCandlish", "密码学公开信"]
 about: ["Anthropic", "Claude", "AI 预训练研究"]
 categories: ["News"]
+youtube: "Ucj28AWQ97s"
+videoTitle: "马斯克批评Claude护栏误伤科研 | Anthropic限制AI预训练研究 【老马AI快报】"
+videoDuration: 492
 chapters:
   - t: "00:00"
     title: "Anthropic 限制 Claude 做 AI 研究"
@@ -47,6 +50,8 @@ faq:
   - q: "公司内部还能继续用这些能力吗？"
     a: "按官方说法，公司内部的研究模型仍保留相关能力，并通过内部安全流程管理使用。Anthropic 还表示把下一代内部预训练的启动推迟了约 6 周，并尝试引入 14 天的等待期用于安全评估。"
 ---
+
+{{< youtube Ucj28AWQ97s >}}
 
 12 月 18 日，Anthropic 宣布：从下一代 Opus 开始，Claude 将拦截与大语言模型预训练有关的研究。第二天，马斯克在 X 上批评这套安全护栏已经干扰了正常科研。这篇按已公开的信息梳理这件事：限制了什么、为什么偏偏是预训练、两层机制怎么运作，以及哪些说法目前还缺独立核实。
 
