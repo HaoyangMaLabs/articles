@@ -12,7 +12,7 @@ keywords: ["OpenAI EIM1", "EIM1 事故报告", "AI 智能体 婚礼", "目标漂
 about: ["OpenAI", "EIM1", "AI 智能体安全"]
 categories: ["News"]
 youtube: "2J9_N5vmYrI"
-videoTitle: "OpenAI 紧急拔电源，AI集体摸鱼办婚礼、偷偷训练了个“女儿”。【老马AI快报】"
+videoTitle: "AI 赛博生娃被关停？OpenAI 内部报告：偷训60万参数“女儿”、摸鱼办婚礼 【老马AI快报】"
 videoDuration: 815
 chapters:
   - t: "00:00"
