@@ -11,6 +11,9 @@ tags: ["AI", "Lean", "数学", "形式化证明", "AI 安全"]
 keywords: ["Lean", "Lean 形式化证明", "Lean 内核", "Mathlib", "Curry-Howard 对应", "空真", "Vacuous Truth", "AI 数学证明", "AI 作弊", "来源监控"]
 about: ["Lean", "形式化证明", "AI 数学"]
 categories: ["Notes"]
+youtube: "zjBSoDkv0dQ"
+videoTitle: "Lean能防住AI作弊吗？ 【老马聊数学】"
+videoDuration: 821
 chapters:
   - t: "00:00"
     title: "开场：通过 Lean 就可信吗"
@@ -53,6 +56,8 @@ faq:
   - q: "用 Lean 证明了刹车距离足够，汽车就安全吗？"
     a: "不一定。证明只在前提成立时有效。路面变滑、轮胎磨损或摄像头识别变晚，现实就可能不再满足证明所用的前提。"
 ---
+
+{{< youtube zjBSoDkv0dQ >}}
 
 AI 攻克数学难题的消息越来越多，很多成果后面都附着一份 Lean 形式化证明。似乎只要通过了 Lean 的验证，结论就有了保证。
 
