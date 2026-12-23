@@ -12,7 +12,7 @@ keywords: ["Lean", "Lean 形式化证明", "Lean 内核", "Mathlib", "Curry-Howa
 about: ["Lean", "形式化证明", "AI 数学"]
 categories: ["Notes"]
 youtube: "zjBSoDkv0dQ"
-videoTitle: "Lean能防住AI作弊吗？ 【老马聊数学】"
+videoTitle: "一文看懂Lean形式化证明，以及如何防止AI作弊 【老马聊数学】"
 videoDuration: 821
 chapters:
   - t: "00:00"
