@@ -11,6 +11,38 @@ tags: ["AI", "AI 安全", "Claude", "Codex", "数学"]
 keywords: ["AI 安全护栏", "宪法分类器", "Constitutional Classifiers", "线性探针", "Linear Probe", "激活值", "决策边界", "阈值", "误拦", "模型回退", "系统指令", "AI 降智"]
 about: ["AI 安全", "线性分类器", "Claude", "Codex"]
 categories: ["Notes"]
+youtube: "9x_G3unvY98"
+videoTitle: "花钱买 Claude 却越用越蠢？AI 安全护栏的数学真相【老马聊数学】"
+videoDuration: 1712
+chapters:
+  - t: "00:00"
+    title: "开场：护栏拦了谁"
+  - t: "01:23"
+    title: "写个分词器，为什么被拒绝"
+  - t: "03:01"
+    title: "宪法分类器：让 AI 检查 AI"
+  - t: "04:57"
+    title: "读取 AI 内部的信息：工厂的例子"
+  - t: "06:45"
+    title: "两个神经元，一条分界线"
+  - t: "10:49"
+    title: "一条直线分不开怎么办"
+  - t: "12:47"
+    title: "两级筛查：探针加分类器"
+  - t: "14:12"
+    title: "护栏收紧，谁先受影响"
+  - t: "17:37"
+    title: "为什么 Agent 更容易被打断"
+  - t: "20:10"
+    title: "没有拒绝，也可能受到限制"
+  - t: "21:40"
+    title: "Codex 为什么一度不写原创音乐"
+  - t: "23:50"
+    title: "系统指令：几行文字改变 AI"
+  - t: "25:08"
+    title: "能不能在训练时就不让它学会"
+  - t: "28:06"
+    title: "我们究竟买到了多少能力"
 faqTitle: "常见问题"
 faq:
   - q: "AI 安全护栏是怎么判断内容有没有风险的？"
@@ -24,6 +56,8 @@ faq:
   - q: "Codex 为什么一度不写原创音乐？"
     a: "OpenAI 尚未公布完整原因，也未必和安全有关。从用户的测试看，模型的能力很可能一直都在，变化的是产品附加给它的指令。"
 ---
+
+{{< youtube 9x_G3unvY98 >}}
 
 最近，随着 Anthropic 不断加码安全措施，不少开发者抱怨 Claude 越来越容易拒答：
 
