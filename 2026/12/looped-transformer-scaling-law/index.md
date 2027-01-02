@@ -1,18 +1,18 @@
 ---
-title: "马斯克押注的 Grok 4.8 循环架构，真能省算力吗？"
-seoTitle: "循环式 Transformer（Looped Transformer）讲解：Grok 4.8 循环架构、参数与算力、KV Cache、循环次数的 Scaling Law 与动态循环"
+title: "马斯克押注的 Grok 循环架构，真能省算力吗？"
+seoTitle: "循环式 Transformer（Looped Transformer）讲解：Grok 5 循环架构、参数与算力、KV Cache、循环次数的 Scaling Law 与动态循环"
 slug: "looped-transformer-scaling-law"
 date: 2026-12-28
 author: "HaoyangMa"
 lang: "zh-CN"
 cover: "images/cover.jpg"
-description: "马斯克公布，Grok 4.8 将采用循环式 Transformer：让同一套神经网络把算过的内容再算一遍。本文从一台加法器讲起，算清参数、训练算力和 KV Cache 三笔账，再看循环次数能不能写进 Scaling Law，以及马斯克说的下一步“动态循环”是什么。"
+description: "马斯克公布，Grok 5 将采用循环式 Transformer：让同一套神经网络把算过的内容再算一遍。本文从一台加法器讲起，算清参数、训练算力和 KV Cache 三笔账，再看循环次数能不能写进 Scaling Law，以及马斯克说的下一步“动态循环”是什么。"
 tags: ["AI", "数学", "Transformer", "Scaling Law", "Grok"]
-keywords: ["循环式 Transformer", "Looped Transformer", "Grok 4.8", "马斯克", "xAI", "Scaling Law", "KV Cache", "Universal Transformers", "SMELT", "Parcae", "动态循环", "混合专家"]
+keywords: ["循环式 Transformer", "Looped Transformer", "Grok 5", "Grok 4.8", "马斯克", "xAI", "Scaling Law", "KV Cache", "Universal Transformers", "SMELT", "Parcae", "动态循环", "混合专家"]
 about: ["循环式 Transformer", "Scaling Law", "大语言模型架构"]
 categories: ["Notes"]
 youtube: "F1peJObKsZk"
-videoTitle: "马斯克押注的 Grok 4.8 循环架构，真能省算力吗？【老马聊数学】"
+videoTitle: "马斯克押注的 Grok 循环架构，真能省算力吗？【老马聊数学】"
 videoDuration: 992
 chapters:
   - t: "00:00"
@@ -43,7 +43,7 @@ faq:
     a: "单纯循环只省参数，每一轮照样要算，KV Cache 也可能要分别保存。但在计算量、参数量和 KV Cache 都拉平的对照实验里，让中间一半网络循环两次，拟合结果预计节省 6.8% 到 18% 的训练计算量。"
   - q: "循环次数越多越好吗？"
     a: "不是。在上述对照实验的小规模测试中，三次和四次都不如两次。推理时增加循环，收益也会逐轮递减，接近训练时的平均循环次数后趋于饱和。"
-  - q: "这些规律适用于 Grok 4.8 吗？"
+  - q: "这些规律适用于 Grok 5 吗？"
     a: "目前没有公开数据可以回答。研究循环次数规律的模型只有 1.4 亿和 3.7 亿参数，和万亿参数模型差了约四个数量级。"
 ---
 
@@ -53,7 +53,7 @@ faq:
 
 过去几年，AI 变强主要靠 **Scaling Law（缩放定律）**：参数更多，数据更多，算力更多。那能不能保持模型的大小不变，只增加它的计算时间？
 
-2026 年 12 月 24 日，马斯克公布了他在这个方向上的押注：xAI 测试了两个模型，一个有 1.7 万亿参数，另一个有 1.8 万亿参数并采用循环架构（looped）。按他的说法，后者的表现远远超过前者，于是 Grok 4.8 选用了循环模型（[帖子存档](https://elonmuskarchive.org/posts/2136222634945790377)）。第二天他又透露，正在训练一个 3.6 万亿参数、循环两次的模型，动用了 22 万块 GB300（[帖子存档](https://elonmuskarchive.org/posts/2136563910790533177)）。
+2026 年 12 月 24 日，马斯克公布了他在这个方向上的押注：xAI 测试了两个模型，一个有 1.7 万亿参数，另一个有 1.8 万亿参数并采用循环架构（looped）。按他的说法，后者的表现远远超过前者，于是 Grok 4.8 选用了循环模型（[帖子存档](https://elonmuskarchive.org/posts/2136222634945790377)）。12 月 31 日，他又宣布把新模型命名为 Grok 5，并向少数用户开放测试（[帖子存档](https://elonmuskarchive.org/posts/2138440381725319215)）。12 月 25 日他还透露，正在训练一个 3.6 万亿参数、循环两次的模型，动用了 22 万块 GB300（[帖子存档](https://elonmuskarchive.org/posts/2136563910790533177)）。
 
 算力这么贵，为什么要让一套已经跑过一遍的神经网络再跑一遍？
 
@@ -164,4 +164,4 @@ L∞ 是损失的下限。每多循环一次，离下限的差距就缩小一个
 
 问题越复杂，它就算得越久。马斯克口中的下一步，八年前就写在这篇论文里了。
 
-*文中配图为视频动画截图，用于演示原理，部分图表根据论文原图重绘。*
+*文中配图为视频动画截图，用于演示原理，部分图表根据论文原图重绘。封面人物照片：Elon Musk，Steve Jurvetson，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)，来自 Wikimedia Commons，有裁剪、抠图和调色。*

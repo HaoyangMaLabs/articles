@@ -1,5 +1,5 @@
 ---
-title: "AI 推翻指数时间假说：近 30 年的猜想倒塌，为什么整个计算机科学界都震动了？"
+title: "整个计算机科学界震动！AI 推翻指数时间假说，30 年理论地基崩塌"
 seoTitle: "指数时间假说（ETH）被 AI 推翻：3SAT、归约、稀疏化引理、亚指数时间算法，以及对 800 多篇论文、密码学和 P 与 NP 的影响"
 slug: "exponential-time-hypothesis-disproved"
 date: 2026-12-26
@@ -12,7 +12,7 @@ keywords: ["指数时间假说", "ETH", "Exponential Time Hypothesis", "3SAT", "
 about: ["指数时间假说", "计算复杂性理论", "AI 数学"]
 categories: ["Notes"]
 youtube: "P40H-d-tnn0"
-videoTitle: "AI 推翻指数时间假说：近 30 年的猜想倒塌，为什么整个计算机科学界都震动了？ 【老马聊数学】"
+videoTitle: "整个计算机科学界震动！AI 推翻指数时间假说，30 年理论地基崩塌【老马聊数学】"
 videoDuration: 2680
 chapters:
   - t: "00:00"
@@ -248,4 +248,4 @@ Lokshtanov 的解释是，这可能来自整个领域长期存在的集体盲区
 
 还有大量研究了几十年的计算问题在等着人们判断：哪些已经找到了自己的求和公式，哪些还不知道这样的公式是否存在。
 
-*文中配图为视频动画截图，用于演示原理；简化公式和表格中的系数只用来说明增长趋势。*
+*文中配图为视频动画截图，用于演示原理；简化公式和表格中的系数只用来说明增长趋势。封面人物照片：Russell Impagliazzo，BöhmMartin，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，来自 Wikimedia Commons，有裁剪和抠图处理。*
