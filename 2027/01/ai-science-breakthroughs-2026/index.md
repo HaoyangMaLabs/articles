@@ -1,5 +1,5 @@
 ---
-title: "2026 AI 科学突破盘点"
+title: "眩晕瘫坐！2026 是 AI 奇点元年吗？一口气盘点从黑洞到千禧年难题"
 seoTitle: "2026 年 AI 科学突破盘点：59 条成果，从毅力号火星车、新超导体到黎曼猜想与千禧年七大难题"
 slug: "ai-science-breakthroughs-2026"
 date: 2027-01-01
@@ -11,6 +11,36 @@ tags: ["AI", "科学", "数学", "年度盘点"]
 keywords: ["AI 科学突破", "2026 年度盘点", "AI for Science", "黎曼猜想", "纳维－斯托克斯方程", "BSD 猜想", "abc 猜想", "指数时间假说", "千禧年难题", "毅力号", "超导体", "Lean 形式化"]
 about: ["AI for Science", "数学", "千禧年大奖难题"]
 categories: ["Notes"]
+youtube: "-cNldfyOW9Q"
+videoTitle: "眩晕瘫坐！2026 是 AI 奇点元年吗？一口气盘点从黑洞到千禧年难题"
+videoDuration: 767
+chapters:
+  - t: "00:00"
+    title: "一月：阶乘整除与毅力号火星车"
+  - t: "01:02"
+    title: "二月：电池寿命、芯片掩模、三维回路"
+  - t: "01:41"
+    title: "三月：拉姆齐数、航迹云、系外行星"
+  - t: "02:20"
+    title: "四月：变形机翼与四种超导体"
+  - t: "03:11"
+    title: "五月：单位距离问题与量子电路"
+  - t: "04:11"
+    title: "六月：断层慢滑动与缺失的氢原子"
+  - t: "04:48"
+    title: "七月：量子校准与四足机器人越障"
+  - t: "05:32"
+    title: "八月：数学十题、临界线零点、太阳黑子"
+  - t: "06:50"
+    title: "九月：聚变加热与流体方程奇点"
+  - t: "07:39"
+    title: "十月：拟黎曼猜想与指数时间假说"
+  - t: "08:48"
+    title: "十一月：M87 黑洞阴影与黎曼猜想"
+  - t: "10:13"
+    title: "十二月：abc 猜想、失传泥板、BSD 猜想"
+  - t: "12:32"
+    title: "年末回望：千禧年七题"
 faqTitle: "常见问题"
 faq:
   - q: "AI 在 2026 年证明黎曼猜想了吗？"
@@ -22,6 +52,8 @@ faq:
   - q: "通过 Lean 机器核验，就等于证明成立吗？"
     a: "机器核验检查的是写进 Lean 的形式化命题。命题有没有准确表达原来的数学问题，还需要数学家审查。"
 ---
+
+{{< youtube "-cNldfyOW9Q" >}}
 
 2026 年，AI 到底参与了哪些科学突破？
 
@@ -215,4 +247,4 @@ faq:
 
 这 59 条里，你觉得哪一条十年后还会被人提起？
 
-*文中配图为视频截图，火星车、流体、断层、泥板等画面含三维示意动画，非实拍；封面黑洞为 AI 生成的示意图。图片与数据署名（均有裁剪、重标或重绘）：火星影像与探测器模型，NASA/JPL-Caltech/University of Arizona；太阳活动区，NASA’s COFFIES DRIVE Science Center / Irina Kitiashvili and Spiridon Kasapis，SDO/HMI；断层地形与事件数据，Mapzen、USGS、Zali 等（Nature Communications, 2026）；M87\* 黑洞，EHT Collaboration（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）；2026 年对照图，Lai、Thyagarajan、Wong、Diakogiannis，[Nature 659, 317–323](https://doi.org/10.1038/s41586-026-11241-9)，Fig. 1，© Crown 2026，CC BY 4.0。*
+*文中配图为视频截图，火星车、流体、断层、泥板等画面含三维示意动画，非实拍；封面由视频画面拼接而成。图片与数据署名（均有裁剪、重标或重绘）：火星影像与探测器模型，NASA/JPL-Caltech/University of Arizona；太阳活动区，NASA’s COFFIES DRIVE Science Center / Irina Kitiashvili and Spiridon Kasapis，SDO/HMI；断层地形与事件数据，Mapzen、USGS、Zali 等（Nature Communications, 2026）；M87\* 黑洞，EHT Collaboration（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）；2026 年对照图，Lai、Thyagarajan、Wong、Diakogiannis，[Nature 659, 317–323](https://doi.org/10.1038/s41586-026-11241-9)，Fig. 1，© Crown 2026，CC BY 4.0。*
